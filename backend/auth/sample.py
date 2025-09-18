@@ -3,6 +3,7 @@ import cv2
 cam = cv2.VideoCapture(0, cv2.CAP_DSHOW) #create a video capture object which is helpful to capture videos through webcam
 cam.set(3, 640) # set video FrameWidth
 cam.set(4, 480) # set video FrameHeight
+cam.set(5,555)
 
 
 detector = cv2.CascadeClassifier('backend\\auth\\haarcascade_frontalface_default.xml')
